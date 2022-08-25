@@ -2,6 +2,8 @@
 
 Use profile *dev* to use port 8080
 
+Open http://localhost:8080
+
 **Usage**
  
 Download directories:
